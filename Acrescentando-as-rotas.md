@@ -1,1 +1,0 @@
-# Como acrescentar uma rota REST utilizando o Epilogue?
